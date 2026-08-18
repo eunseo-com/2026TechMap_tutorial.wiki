@@ -6,6 +6,7 @@
 
 - [SceneKit](SceneKit)
 - [RealityKit](RealityKit)
+- [실기기 AR 카메라 진단](실기기-카메라-진단)
 
 ## 비교와 전환
 
